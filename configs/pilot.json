@@ -1,0 +1,6 @@
+{
+  "seed": 73, "bpw": 0.75, "rotations": 3, "steps": 40,
+  "layers": [2, 6, 10, 14], "projections": ["down_proj"],
+  "calibration": [920, 921, 1016, 1020], "probe": [918, 917, 919, 1024],
+  "fractions": [0.22, 0.63]
+}

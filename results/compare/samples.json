@@ -1,0 +1,114 @@
+[
+  {
+    "ep": 920,
+    "frame": 31,
+    "task": 29,
+    "instruction": "pick up the chocolate pudding and place it in the basket",
+    "split": "calibration"
+  },
+  {
+    "ep": 920,
+    "frame": 89,
+    "task": 29,
+    "instruction": "pick up the chocolate pudding and place it in the basket",
+    "split": "calibration"
+  },
+  {
+    "ep": 921,
+    "frame": 33,
+    "task": 27,
+    "instruction": "pick up the butter and place it in the basket",
+    "split": "calibration"
+  },
+  {
+    "ep": 921,
+    "frame": 93,
+    "task": 27,
+    "instruction": "pick up the butter and place it in the basket",
+    "split": "calibration"
+  },
+  {
+    "ep": 1016,
+    "frame": 28,
+    "task": 22,
+    "instruction": "pick up the cream cheese and place it in the basket",
+    "split": "calibration"
+  },
+  {
+    "ep": 1016,
+    "frame": 81,
+    "task": 22,
+    "instruction": "pick up the cream cheese and place it in the basket",
+    "split": "calibration"
+  },
+  {
+    "ep": 1020,
+    "frame": 33,
+    "task": 24,
+    "instruction": "pick up the alphabet soup and place it in the basket",
+    "split": "calibration"
+  },
+  {
+    "ep": 1020,
+    "frame": 95,
+    "task": 24,
+    "instruction": "pick up the alphabet soup and place it in the basket",
+    "split": "calibration"
+  },
+  {
+    "ep": 918,
+    "frame": 33,
+    "task": 29,
+    "instruction": "pick up the chocolate pudding and place it in the basket",
+    "split": "probe"
+  },
+  {
+    "ep": 918,
+    "frame": 96,
+    "task": 29,
+    "instruction": "pick up the chocolate pudding and place it in the basket",
+    "split": "probe"
+  },
+  {
+    "ep": 917,
+    "frame": 31,
+    "task": 27,
+    "instruction": "pick up the butter and place it in the basket",
+    "split": "probe"
+  },
+  {
+    "ep": 917,
+    "frame": 88,
+    "task": 27,
+    "instruction": "pick up the butter and place it in the basket",
+    "split": "probe"
+  },
+  {
+    "ep": 919,
+    "frame": 34,
+    "task": 22,
+    "instruction": "pick up the cream cheese and place it in the basket",
+    "split": "probe"
+  },
+  {
+    "ep": 919,
+    "frame": 96,
+    "task": 22,
+    "instruction": "pick up the cream cheese and place it in the basket",
+    "split": "probe"
+  },
+  {
+    "ep": 1024,
+    "frame": 29,
+    "task": 24,
+    "instruction": "pick up the alphabet soup and place it in the basket",
+    "split": "probe"
+  },
+  {
+    "ep": 1024,
+    "frame": 84,
+    "task": 24,
+    "instruction": "pick up the alphabet soup and place it in the basket",
+    "split": "probe"
+  }
+]

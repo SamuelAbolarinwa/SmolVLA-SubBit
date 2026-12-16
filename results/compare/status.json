@@ -1,0 +1,178 @@
+{
+  "id": "20261215T175046247660Z",
+  "python": "3.12.16",
+  "status": "passed",
+  "stage": "complete",
+  "elapsed_s": 213.16,
+  "device": "cpu",
+  "packages": {
+    "torch": "2.8.0+cpu",
+    "torchvision": "0.23.0+cpu",
+    "transformers": "4.57.6",
+    "lerobot": "0.4.4",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2",
+    "av": "19.1.0",
+    "pyarrow": "26.0.1",
+    "datasets": "4.4.2",
+    "numpy": "2.3.5"
+  },
+  "config": {
+    "seed": 73,
+    "bpw": 0.75,
+    "rotations": 3,
+    "steps": 100,
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "projections": [
+      "down_proj"
+    ],
+    "calibration": [
+      920,
+      921,
+      1016,
+      1020
+    ],
+    "probe": [
+      918,
+      917,
+      919,
+      1024
+    ],
+    "fractions": [
+      0.22,
+      0.63
+    ],
+    "integer_controls": true,
+    "exclude_padding": true
+  },
+  "base_sha256": "9a9f6413e42c0f332fccbce9a0dc796af2790f82cf002f791cdbf7e01e1afca8",
+  "revisions": {
+    "lerobot/smolvla_libero": "1611e7bf8e0769ca05e39c7604fdee32a96dd82d",
+    "HuggingFaceTB/SmolVLM2-500M-Video-Instruct": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+    "lerobot/libero": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4"
+  },
+  "source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assets.py": "f4efca2ed8d69b0cee205d759e7d22b32d017cb79737810c5d6de8dfa6cb1e2f",
+    "binary.py": "1ea0f77204f32c67109a51dd9c4d4bb50bbb733f691927cbbb615fd277f88245",
+    "cli.py": "c858f229ac8494a285b1ead6f09ddc24dd019c059625ec38ab53ebeb08bf1e18",
+    "controls.py": "76e61cabefed590c3259f5e1c7c366c5433fa67cda50f4d52f8de660b03893cf",
+    "experiment.py": "043bf27fbebb457ded31bdeaa4153e4943f13f33bfdeab81ef9e66ec586c1571",
+    "export.py": "a11accfeeda423bfd2bb3b5365a7d838f1d97fc6038c34dd69e863456bd2568a",
+    "observations.py": "1d6a7b219637684b19b348560ecdd2ae9a40b9b17b82a607c64ba674476e910a",
+    "policy.py": "1d273bd61f0186cf80d98c684bbeb422b55e4560a1efdef4d7c668a277d6a4e7"
+  },
+  "gpu": null,
+  "result": {
+    "metrics": {
+      "reference": {
+        "rmse_first10": 0.0,
+        "rmse_all50": 0.0,
+        "grip_flips_first10": 0,
+        "grip_total": 80,
+        "demo_mae_first10": 0.02414071559906006,
+        "per_sample_rmse10": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "simulated_int8": {
+        "rmse_first10": 0.0019335217075422406,
+        "rmse_all50": 0.0021087368950247765,
+        "grip_flips_first10": 0,
+        "grip_total": 80,
+        "demo_mae_first10": 0.02412750944495201,
+        "per_sample_rmse10": [
+          0.0013455050066113472,
+          0.0022131791338324547,
+          0.0020372027065604925,
+          0.0013928483240306377,
+          0.0029235261026769876,
+          0.0016625523567199707,
+          0.0021067855414003134,
+          0.001166040194220841
+        ]
+      },
+      "simulated_int4": {
+        "rmse_first10": 0.03785379230976105,
+        "rmse_all50": 0.059558551758527756,
+        "grip_flips_first10": 0,
+        "grip_total": 80,
+        "demo_mae_first10": 0.02495776303112507,
+        "per_sample_rmse10": [
+          0.035543043166399,
+          0.019647179171442986,
+          0.03588788956403732,
+          0.03159989416599274,
+          0.06863750517368317,
+          0.029529960826039314,
+          0.03960077092051506,
+          0.01939365454018116
+        ]
+      },
+      "initial": {
+        "rmse_first10": 0.2034386396408081,
+        "rmse_all50": 0.49234136939048767,
+        "grip_flips_first10": 0,
+        "grip_total": 80,
+        "demo_mae_first10": 0.05258059874176979,
+        "per_sample_rmse10": [
+          0.18642783164978027,
+          0.3363308608531952,
+          0.13115185499191284,
+          0.18480078876018524,
+          0.1635618656873703,
+          0.20344947278499603,
+          0.21204230189323425,
+          0.13698962330818176
+        ]
+      },
+      "recovered": {
+        "rmse_first10": 0.1565578281879425,
+        "rmse_all50": 0.27921023964881897,
+        "grip_flips_first10": 1,
+        "grip_total": 80,
+        "demo_mae_first10": 0.03179079294204712,
+        "per_sample_rmse10": [
+          0.12854649126529694,
+          0.19577138125896454,
+          0.2601169943809509,
+          0.1019153892993927,
+          0.18829162418842316,
+          0.12049845606088638,
+          0.09326858073472977,
+          0.06717120856046677
+        ]
+      }
+    },
+    "target_parameters": 36864000,
+    "tensor_payload_bytes": 3453750,
+    "target_bpw": 0.74951171875,
+    "overlay_file_bytes": 3463990,
+    "overlay_sha256": "74c6a0e422867ef792109778cdb330b44371e2ee0081e0f83eb5276332e6afdf",
+    "probe_observations": 8,
+    "calibration_observations": 8
+  }
+}

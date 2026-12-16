@@ -1,0 +1,14 @@
+.cache/
+runs/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.safetensors
+*.pt
+*.parquet
+*.mp4
+.env
+kaggle.json
+!results/*/recovered.safetensors

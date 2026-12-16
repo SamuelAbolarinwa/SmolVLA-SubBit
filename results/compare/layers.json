@@ -1,0 +1,452 @@
+{
+  "model.vlm_with_expert.vlm.model.text_model.layers.0.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.6444658637046814,
+    "relative_after": 0.23736824095249176,
+    "loss_trace": [
+      [
+        1,
+        0.4294474720954895
+      ],
+      [
+        25,
+        0.12136439234018326
+      ],
+      [
+        50,
+        0.07324957847595215
+      ],
+      [
+        75,
+        0.07001084089279175
+      ],
+      [
+        100,
+        0.054850369691848755
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.1.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7073941230773926,
+    "relative_after": 0.3664984107017517,
+    "loss_trace": [
+      [
+        1,
+        0.49046266078948975
+      ],
+      [
+        25,
+        0.22493582963943481
+      ],
+      [
+        50,
+        0.16526836156845093
+      ],
+      [
+        75,
+        0.14754334092140198
+      ],
+      [
+        100,
+        0.13384422659873962
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.2.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7675264477729797,
+    "relative_after": 0.479141503572464,
+    "loss_trace": [
+      [
+        1,
+        0.6306665539741516
+      ],
+      [
+        25,
+        0.3925488591194153
+      ],
+      [
+        50,
+        0.2845686674118042
+      ],
+      [
+        75,
+        0.2817520797252655
+      ],
+      [
+        100,
+        0.2340095341205597
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.3.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.6372582912445068,
+    "relative_after": 0.13929781317710876,
+    "loss_trace": [
+      [
+        1,
+        0.40016257762908936
+      ],
+      [
+        25,
+        0.11734578758478165
+      ],
+      [
+        50,
+        0.032162945717573166
+      ],
+      [
+        75,
+        0.028199076652526855
+      ],
+      [
+        100,
+        0.026313461363315582
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.4.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7750082612037659,
+    "relative_after": 0.49066808819770813,
+    "loss_trace": [
+      [
+        1,
+        0.6083065867424011
+      ],
+      [
+        25,
+        0.36792612075805664
+      ],
+      [
+        50,
+        0.3040204346179962
+      ],
+      [
+        75,
+        0.29158520698547363
+      ],
+      [
+        100,
+        0.23371055722236633
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.5.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.774872899055481,
+    "relative_after": 0.4790319800376892,
+    "loss_trace": [
+      [
+        1,
+        0.5881733894348145
+      ],
+      [
+        25,
+        0.3635789752006531
+      ],
+      [
+        50,
+        0.27261847257614136
+      ],
+      [
+        75,
+        0.26564279198646545
+      ],
+      [
+        100,
+        0.21873964369297028
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.6.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7514187693595886,
+    "relative_after": 0.43475010991096497,
+    "loss_trace": [
+      [
+        1,
+        0.5714396834373474
+      ],
+      [
+        25,
+        0.33279696106910706
+      ],
+      [
+        50,
+        0.2401261329650879
+      ],
+      [
+        75,
+        0.193632110953331
+      ],
+      [
+        100,
+        0.19184443354606628
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.7.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7624940872192383,
+    "relative_after": 0.47747933864593506,
+    "loss_trace": [
+      [
+        1,
+        0.604802131652832
+      ],
+      [
+        25,
+        0.37713947892189026
+      ],
+      [
+        50,
+        0.3215484321117401
+      ],
+      [
+        75,
+        0.25580307841300964
+      ],
+      [
+        100,
+        0.23853561282157898
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.8.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7419874668121338,
+    "relative_after": 0.4446980655193329,
+    "loss_trace": [
+      [
+        1,
+        0.5817425847053528
+      ],
+      [
+        25,
+        0.32438600063323975
+      ],
+      [
+        50,
+        0.2668999433517456
+      ],
+      [
+        75,
+        0.2402685433626175
+      ],
+      [
+        100,
+        0.2000897377729416
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.9.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7832332849502563,
+    "relative_after": 0.5082809329032898,
+    "loss_trace": [
+      [
+        1,
+        0.6407713890075684
+      ],
+      [
+        25,
+        0.42743271589279175
+      ],
+      [
+        50,
+        0.3390532433986664
+      ],
+      [
+        75,
+        0.28278520703315735
+      ],
+      [
+        100,
+        0.2678220570087433
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.10.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7727410197257996,
+    "relative_after": 0.5125142931938171,
+    "loss_trace": [
+      [
+        1,
+        0.5952619910240173
+      ],
+      [
+        25,
+        0.3952970504760742
+      ],
+      [
+        50,
+        0.3289869427680969
+      ],
+      [
+        75,
+        0.2736879587173462
+      ],
+      [
+        100,
+        0.2774307429790497
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.11.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7942389249801636,
+    "relative_after": 0.5061314702033997,
+    "loss_trace": [
+      [
+        1,
+        0.6183483600616455
+      ],
+      [
+        25,
+        0.45739462971687317
+      ],
+      [
+        50,
+        0.3426309823989868
+      ],
+      [
+        75,
+        0.2959027588367462
+      ],
+      [
+        100,
+        0.2573809325695038
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.12.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7725121974945068,
+    "relative_after": 0.48502665758132935,
+    "loss_trace": [
+      [
+        1,
+        0.6012001633644104
+      ],
+      [
+        25,
+        0.39210909605026245
+      ],
+      [
+        50,
+        0.2992466986179352
+      ],
+      [
+        75,
+        0.24681055545806885
+      ],
+      [
+        100,
+        0.2292601317167282
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.13.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7077980637550354,
+    "relative_after": 0.3939453959465027,
+    "loss_trace": [
+      [
+        1,
+        0.46105819940567017
+      ],
+      [
+        25,
+        0.22210389375686646
+      ],
+      [
+        50,
+        0.19821284711360931
+      ],
+      [
+        75,
+        0.17004093527793884
+      ],
+      [
+        100,
+        0.15010398626327515
+      ]
+    ]
+  },
+  "model.vlm_with_expert.vlm.model.text_model.layers.14.mlp.down_proj": {
+    "rank": 505,
+    "bpw": 0.74951171875,
+    "weights": 2457600,
+    "calibration_rows": 1126,
+    "relative_before": 0.7815972566604614,
+    "relative_after": 0.48405611515045166,
+    "loss_trace": [
+      [
+        1,
+        0.638404905796051
+      ],
+      [
+        25,
+        0.4071717858314514
+      ],
+      [
+        50,
+        0.2972724437713623
+      ],
+      [
+        75,
+        0.2589944899082184
+      ],
+      [
+        100,
+        0.24895785748958588
+      ]
+    ]
+  }
+}

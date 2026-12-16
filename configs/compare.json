@@ -1,0 +1,44 @@
+{
+  "seed": 73,
+  "bpw": 0.75,
+  "rotations": 3,
+  "steps": 100,
+  "layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "projections": [
+    "down_proj"
+  ],
+  "calibration": [
+    920,
+    921,
+    1016,
+    1020
+  ],
+  "probe": [
+    918,
+    917,
+    919,
+    1024
+  ],
+  "fractions": [
+    0.22,
+    0.63
+  ],
+  "integer_controls": true,
+  "exclude_padding": true
+}

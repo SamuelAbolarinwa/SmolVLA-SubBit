@@ -1,0 +1,24 @@
+# Use the CUDA-enabled torch/torchvision already installed by Kaggle.
+# Install lerobot==0.4.4 separately with --no-deps to skip optional robot drivers.
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+datasets==4.4.2
+diffusers==0.35.2
+draccus==0.10.0
+num2words==0.5.14
+accelerate>=1.9,<2
+safetensors>=0.5,<1
+av>=14,<20
+pyarrow>=18,<27
+einops>=0.8,<1
+gymnasium>=1,<2
+pyserial==3.5
+deepdiff>=8,<10
+jsonlines>=4
+termcolor>=2
+imageio>=2.35
+imageio-ffmpeg>=0.5
+opencv-python-headless>=4.9
+rich>=13
+packaging>=24,<26
